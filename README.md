@@ -1,2 +1,2 @@
-# signal-detector-controller
-Detect any device signal and instantly transform your phone into its remote control
+# Signal Detector & Controller
+An Expo app to detect wireless signals and transform into a remote control.

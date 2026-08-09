@@ -1,0 +1,1 @@
+{"name": "signal-detector", "version": "1.0.0", "scripts": {"start": "expo start"}, "dependencies": {"react": "18.2.0", "react-native": "0.72.6", "expo": "~49.0.15", "react-navigation": "^4.4.4"}}
